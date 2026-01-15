@@ -1,0 +1,238 @@
+/* Form container */
+.form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h1, .form-container h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-container h4 {
+  font-weight: normal;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  text-align: left;
+  font-size: 1.1em;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Required field asterisk styling - bright orange for visibility */
+.required-asterisk {
+  color: #f97426 !important;
+  font-weight: bold !important;
+  font-size: 1.2em !important;
+  margin-left: 4px;
+  text-shadow: 0 1px 2px rgba(249, 116, 38, 0.3);
+  display: inline-block;
+}
+
+/* Make asterisks more visible in form containers */
+.form-container .required-asterisk,
+.form-container label .required-asterisk,
+.form-container h3 .required-asterisk,
+label .required-asterisk,
+h3 .required-asterisk {
+  color: #f97426 !important;
+  font-weight: bold !important;
+  font-size: 1.2em !important;
+  margin-left: 4px;
+  text-shadow: 0 1px 2px rgba(249, 116, 38, 0.3);
+  display: inline-block;
+}
+
+/* Ensure asterisks are visible in input groups */
+.input-group label .required-asterisk {
+  color: #f97426 !important;
+  font-weight: bold !important;
+  font-size: 1.2em !important;
+  margin-left: 4px;
+  text-shadow: 0 1px 2px rgba(249, 116, 38, 0.3);
+}
+
+/* Helper text styling - make it more visible */
+.helper-text {
+  color: #f97426 !important;
+  font-size: 0.9em;
+  font-weight: 500;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.form-container .helper-text,
+.input-group .helper-text {
+  color: #f97426 !important;
+  font-size: 0.9em;
+  font-weight: 500;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* Override Bootstrap's text-muted for helper text in forms */
+.form-container small.helper-text,
+.input-group small.helper-text {
+  color: #f97426 !important;
+  margin-bottom: 15px;
+}
+
+/* Asterisk inside helper text */
+.helper-text .required-asterisk {
+  color: #f97426 !important;
+  font-weight: bold !important;
+  font-size: 1em !important;
+  margin-right: 4px;
+  text-shadow: 0 1px 2px rgba(249, 116, 38, 0.3);
+}
+
+.form-container input[type="text"],
+.form-container input[type="number"],
+.form-container input[type="email"],
+.form-container input[type="email"],
+.form-container input[type="url"],
+.form-container textarea,
+.form-container input[type="file"],
+.form-container select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.form-container textarea {
+  resize: vertical;
+}
+
+.form-container button[type="button"],
+.form-container button[type=""] {
+  width: 50%;
+  padding: 10px;
+  background-color: #090d62;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.form-container button[type="button"]:hover,
+.form-container button[type="submit"]:hover {
+  background-color: #070a4d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(9, 13, 98, 0.3);
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    padding: 10px;
+  }
+
+  .form-container input[type="text"],
+  .form-container input[type="url"],
+  .form-container textarea,
+  .form-container input[type="file"] ,
+  .form-container select {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .form-container button[type="button"],
+  .form-container button[type="submit"] {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+/* Container for dynamic fields */
+#itineraryContainer div, 
+#highlightContainer div, 
+#includedContainer div, 
+#exclusionContainer div, 
+#imageContainer div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+#itineraryContainer textarea, 
+#highlightContainer textarea, 
+#includedContainer textarea, 
+#exclusionContainer textarea {
+  width: calc(100% - 20px);
+}
+
+#itineraryContainer button,
+#highlightContainer button,
+#includedContainer button,
+#exclusionContainer button,
+#imageContainer button {
+  align-self: flex-start;
+  background-color: #dc3545;
+}
+
+#itineraryContainer button:hover,
+#highlightContainer button:hover,
+#includedContainer button:hover,
+#exclusionContainer button:hover,
+#imageContainer button:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* Button container styling - override form-container button styles */
+.button-container {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+.button-container button {
+  width: auto !important;
+  min-width: 80px;
+  padding: 8px 16px;
+  margin-bottom: 0 !important;
+}
+
+.button-container button[type="button"] {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.button-container button[type="button"]:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+.button-container .btn-success {
+  width: auto !important;
+  min-width: 80px;
+}
